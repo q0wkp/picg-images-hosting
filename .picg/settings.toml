@@ -1,0 +1,33 @@
+# PiCG settings. PiCG rewrites this file when settings change; comments are not kept.
+version = 1
+
+[upload]
+auto_upload = false
+subfolder = "none"
+custom_subfolder = ""
+time_format = "yyyy/MM"
+hash = false
+prefix_enabled = false
+prefix = ""
+strip_metadata = true
+
+[compress]
+enabled = true
+encoder = "webp"
+quality = 80
+
+[watermark]
+enabled = false
+text = "PicX"
+size = 50
+color = "#ffffff"
+opacity = 0.5
+position = "bottom-right"
+
+[link]
+rule = "pages"
+format = "url"
+rules = []
+formats = []
+
+
